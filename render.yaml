@@ -3,6 +3,9 @@ services:
     name: projectify-redis
     plan: starter
     maxmemoryPolicy: noeviction
+    ipAllowList:
+      - source: 0.0.0.0/0
+        description: Allow access from Render services
 
   - type: web
     name: projectify-api
