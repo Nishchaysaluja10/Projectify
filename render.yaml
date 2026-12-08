@@ -1,4 +1,9 @@
 services:
+  - type: keyvalue
+    name: projectify-redis
+    plan: starter
+    maxmemoryPolicy: noeviction
+
   - type: web
     name: projectify-api
     runtime: python
